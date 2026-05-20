@@ -1,0 +1,27 @@
+body {
+  background: linear-gradient(135deg, #2e1065, #4c1d95, #6d28d9);
+  min-height: 100vh;
+  color: white;
+}
+
+.bg-purple {
+  background: #4c1d95;
+}
+
+.card-custom {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.btn-purple {
+  background: #7c3aed;
+  color: white;
+}
+
+.btn-purple:hover {
+  background: #5b21b6;
+  color: white;
+}
